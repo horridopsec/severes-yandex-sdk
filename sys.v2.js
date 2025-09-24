@@ -1802,7 +1802,7 @@ var YaGames;
         const ie = se,
             ce = new Set(["ru", "uk", "be", "kk", "uz"]);
         var le = (e => (e.BE = "be", e.EN = "en", e.KK = "kk", e.RU = "ru", e.TR = "tr", e.UK = "uk", e.UZ = "uz", e))(le || {});
-        const de = le.RU;
+        const de = le.EN;
 
         function ue(e, t = de, r = "") {
             if (e) {
@@ -3996,4 +3996,5 @@ var YaGames;
         const Zr = Qr
     })(), YaGames = n.default
 })();
+
 //# sourceMappingURL=https://s3.mdst.yandex.net/games/source-maps/_/sdk/sdk-v2/v2.bf3b2270ec7106184d43.js.map
